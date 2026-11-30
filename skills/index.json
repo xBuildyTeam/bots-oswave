@@ -8,5 +8,10 @@
   "checker_usage": "python3 skills/check_skill.py --strict skills/<name>",
   "manifest_usage": "python3 skills/check_skill.py --manifest skills/<name>",
   "tests": "python3 skills/tests/run.py",
-  "skills": []
+  "skills": [],
+  "sha256": {
+    "FORMAT.md": "4d6afffb8b403515dc761c8b521231cde930acd9043b1bb37f4f96d5cecca525",
+    "check_skill.py": "ccc8770024c05e8441968afa061ddea717ea21e910e4fb3c5d2c8ad0f316e8a5",
+    "tests/run.py": "704fcdde7f209a44a1e7ff7ce7bd76da35d53449c134853a0a29f6c0d1642398"
+  }
 }
