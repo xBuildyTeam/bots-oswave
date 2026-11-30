@@ -8,7 +8,26 @@
   "checker_usage": "python3 skills/check_skill.py --strict skills/<name>",
   "manifest_usage": "python3 skills/check_skill.py --manifest skills/<name>",
   "tests": "python3 skills/tests/run.py",
-  "skills": [],
+  "skills": [
+    {
+      "name": "wave-guide",
+      "version": "1.0.0",
+      "summary": "How Wave OS works and how to help a user inside it: apps, tabs, routing, the wallet-approval rule and how outside agents reach Wave over MCP.",
+      "path": "skills/wave-guide/",
+      "url": "https://bots.oswave.io/skills/wave-guide/SKILL.md",
+      "files": 2,
+      "bytes": 16316,
+      "fingerprint": "sha256:34d70936881908cc6dbe77462ee09120f776d7ddbb1114671cdad4b6a77fbf32",
+      "tags": [
+        "wave",
+        "guide",
+        "routing",
+        "bots",
+        "dapps",
+        "wallet"
+      ]
+    }
+  ],
   "sha256": {
     "FORMAT.md": "4d6afffb8b403515dc761c8b521231cde930acd9043b1bb37f4f96d5cecca525",
     "check_skill.py": "ccc8770024c05e8441968afa061ddea717ea21e910e4fb3c5d2c8ad0f316e8a5",
