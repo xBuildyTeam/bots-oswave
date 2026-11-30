@@ -11,13 +11,13 @@
   "skills": [
     {
       "name": "wave-guide",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "summary": "How Wave OS works and how to help a user inside it: apps, tabs, routing, the wallet-approval rule and how outside agents reach Wave over MCP.",
       "path": "skills/wave-guide/",
       "url": "https://bots.oswave.io/skills/wave-guide/SKILL.md",
-      "files": 2,
-      "bytes": 16316,
-      "fingerprint": "sha256:34d70936881908cc6dbe77462ee09120f776d7ddbb1114671cdad4b6a77fbf32",
+      "files": 7,
+      "bytes": 61260,
+      "fingerprint": "sha256:f277799eebb7c67fdf0c13968977e9e5703faf9b616b90d51e20bcea8d990c4e",
       "tags": [
         "wave",
         "guide",

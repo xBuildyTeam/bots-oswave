@@ -1,21 +1,46 @@
 {
   "schema": "wave.skill.manifest/1",
   "name": "wave-guide",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "format": "wave.skill/1",
-  "file_count": 2,
-  "total_bytes": 16316,
+  "file_count": 7,
+  "total_bytes": 61260,
   "files": [
     {
       "path": "SKILL.md",
       "size": 11439,
-      "sha256": "be1c0ad934c7044bffeadaa5896f524ec3fa4b1bd6b59b0166b002cc23dc02c3"
+      "sha256": "a10f830631fdef48a8421c93136e230570560be7557d35b2b56fa89d5bc973c8"
     },
     {
       "path": "evals.json",
       "size": 4877,
       "sha256": "3c347de2c75c00e5da1685aca252f804fef6866b5aadedf83d9ecfeda57eb1f2"
+    },
+    {
+      "path": "references/actions.md",
+      "size": 4467,
+      "sha256": "517ab803d8e953c74ec356f3642317697d969fff6ad226e201e63f1fc47cf122"
+    },
+    {
+      "path": "references/screens.md",
+      "size": 16392,
+      "sha256": "3cdbe17dcfd18f94b44ddc8122084f15755d414b363e1b7a3fd9b89c4d5b98a6"
+    },
+    {
+      "path": "references/sources.md",
+      "size": 6564,
+      "sha256": "40423fda99b923504538a758d63f19693ec52621372b84beeb6b339b67e97993"
+    },
+    {
+      "path": "references/web.md",
+      "size": 9108,
+      "sha256": "88aee508bfc3666564bce60e2415a6cb480a87465d963b362d6b459b6efd1df0"
+    },
+    {
+      "path": "scripts/sync_from_sources.py",
+      "size": 8413,
+      "sha256": "5d084f682c4e7e7b6e22c93ac8e220c953d6e7f6e7f459d80b180196a29e49ef"
     }
   ],
-  "fingerprint": "sha256:34d70936881908cc6dbe77462ee09120f776d7ddbb1114671cdad4b6a77fbf32"
+  "fingerprint": "sha256:f277799eebb7c67fdf0c13968977e9e5703faf9b616b90d51e20bcea8d990c4e"
 }
