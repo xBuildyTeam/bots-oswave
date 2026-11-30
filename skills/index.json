@@ -1,0 +1,12 @@
+{
+  "schema": "wave.skill.index/1",
+  "format": "wave.skill/1",
+  "guide": "https://bots.oswave.io/skills/FORMAT.md",
+  "guide_version": "1.0.0",
+  "checker": "https://bots.oswave.io/skills/check_skill.py",
+  "checker_version": "1.0.0",
+  "checker_usage": "python3 skills/check_skill.py --strict skills/<name>",
+  "manifest_usage": "python3 skills/check_skill.py --manifest skills/<name>",
+  "tests": "python3 skills/tests/run.py",
+  "skills": []
+}

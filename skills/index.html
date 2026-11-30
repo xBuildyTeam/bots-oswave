@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wave skills (wave.skill/1)</title><meta name="description" content="Wave skills: installable agent skills for Wave OS (wave.skill/1). The format, the checker and the skills.">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;background:#0b0b14;color:#e8e8f0}a{color:#9fb4ff}code{background:#1c1c2c;padding:2px 6px;border-radius:4px}li{margin:6px 0}h2{font-size:1.1em;margin-top:1.8em}</style></head>
+<body><h1>Wave skills</h1>
+<p>A Wave skill (<code>wave.skill/1</code>) is a folder that teaches an agent one job in Wave OS: a <code>SKILL.md</code> with standard frontmatter, an <code>evals.json</code> with test cases, and a generated <code>skill.json</code> manifest whose sha256 fingerprint can later be minted as a Theta card. It installs into Claude, Hermes, Superagent and OpenAI-style skill loaders as-is.</p>
+<h2>Start here</h2>
+<ul>
+<li><a href="FORMAT.md">FORMAT.md</a>: the format (layout, frontmatter fields, evals, fingerprint algorithm, safety rules)</li>
+<li><a href="check_skill.py">check_skill.py</a>: the checker (Python 3, no installs): <code>python3 check_skill.py --strict my-skill/</code></li>
+<li><a href="index.json">index.json</a>: skills, versions and fingerprints, for machines</li>
+<li><a href="tests/run.py">tests/run.py</a>: the checker's own regression tests</li>
+</ul>
+<h2>Skills</h2>
+<ul id="skills"><li>No skills published yet. The first is <code>wave-guide</code>.</li></ul>
+<p>Build one: make the folder, write <code>SKILL.md</code> and <code>evals.json</code>, run <code>python3 check_skill.py --manifest</code> then <code>--strict</code>, and ship only with 0 errors. Wallet actions are always the user's own click; no skill may approve, mint, send, swap or ask for keys.</p>
+<script>
+fetch("index.json").then(r=>r.json()).then(d=>{if(!d.skills||!d.skills.length)return;document.getElementById("skills").innerHTML=d.skills.map(s=>`<li><a href="${s.path}/SKILL.md">${s.name}</a> <code>${s.version}</code>: ${s.description||""}</li>`).join("")}).catch(()=>{});
+</script>
+</body></html>
