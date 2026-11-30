@@ -11,7 +11,7 @@
 <li><a href="tests/run.py">tests/run.py</a>: the checker's own regression tests</li>
 </ul>
 <h2>Skills</h2>
-<ul id="skills"><li>No skills published yet. The first is <code>wave-guide</code>.</li></ul>
+<ul id="skills"><li><a href="skills/wave-guide/SKILL.md">wave-guide</a> <code>1.1.1</code>: how Wave OS works and how to help a user inside it: apps, tabs, routing, the wallet-approval rule, Undo/Stop and how outside agents reach Wave over MCP.</li></ul>
 <p>Build one: make the folder, write <code>SKILL.md</code> and <code>evals.json</code>, run <code>python3 check_skill.py --manifest</code> then <code>--strict</code>, and ship only with 0 errors. Wallet actions are always the user's own click; no skill may approve, mint, send, swap or ask for keys.</p>
 <script>
 fetch("index.json").then(r=>r.json()).then(d=>{if(!d.skills||!d.skills.length)return;document.getElementById("skills").innerHTML=d.skills.map(s=>`<li><a href="${s.path}/SKILL.md">${s.name}</a> <code>${s.version}</code>: ${s.description||""}</li>`).join("")}).catch(()=>{});
