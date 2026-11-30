@@ -1,15 +1,15 @@
 {
   "schema": "wave.skill.manifest/1",
   "name": "wave-guide",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "format": "wave.skill/1",
   "file_count": 7,
-  "total_bytes": 61260,
+  "total_bytes": 61379,
   "files": [
     {
       "path": "SKILL.md",
-      "size": 11439,
-      "sha256": "a10f830631fdef48a8421c93136e230570560be7557d35b2b56fa89d5bc973c8"
+      "size": 11521,
+      "sha256": "fba33e5d378db421f00e98e48974eddcd2de55cd282c17e38411219d80324415"
     },
     {
       "path": "evals.json",
@@ -38,9 +38,9 @@
     },
     {
       "path": "scripts/sync_from_sources.py",
-      "size": 8413,
-      "sha256": "5d084f682c4e7e7b6e22c93ac8e220c953d6e7f6e7f459d80b180196a29e49ef"
+      "size": 8450,
+      "sha256": "227764df66641a8de1b97d0dbfbb022793490d7625a4c47fe7fbe6a5b4411ad3"
     }
   ],
-  "fingerprint": "sha256:f277799eebb7c67fdf0c13968977e9e5703faf9b616b90d51e20bcea8d990c4e"
+  "fingerprint": "sha256:8ca2d706ab859797815aebd2c292731eb49913618984810b1750af24a0a3963a"
 }

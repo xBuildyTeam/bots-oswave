@@ -1,7 +1,7 @@
 ---
 name: wave-guide
 description: How Wave OS works and how to help a user inside it. Wave is a desktop app and a web app (web.oswave.io) for verified AI bots, dApps and memory cards published on the Theta blockchain. Use this skill when a user asks what Wave is, which app or tab does something, how to make a bot, a dApp, a card or a Wave Site, what Wave Trainer, Wave Command, the Vault or BrainVault are, or how an outside agent reaches Wave over MCP.
-version: 1.1.0
+version: 1.1.1
 schema: wave.skill/1
 license: MIT
 author: xBuildy <https://oswave.io>
@@ -157,6 +157,7 @@ Migration and Games. It never makes bots or dApps — this is the single most co
 python3 skills/wave-guide/scripts/sync_from_sources.py \
     --desktop ../wave-desktop/src/shared/appGuide.ts \
     --web ../wave-web-app/base44/shared/wavey-guide.ts
+# --dry-run shows what would change; --desktop/--web are optional and independent
 python3 skills/check_skill.py --manifest skills/wave-guide   # regenerate skill.json
 python3 skills/check_skill.py --strict skills/wave-guide     # must be clean
 ```
